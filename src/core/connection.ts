@@ -12,7 +12,8 @@ export async function startWhatsappConnection(commands: Map<string, Command>, ms
 
     const sock = makeWASocket({
         auth: state,
-        browser: Browsers.macOS("Desktop"),
+        // browser: Browsers.macOS("Desktop"),
+        browser: Browsers.macOS("Chrome"),
         logger: pino({ level: "silent" }),
         version: [2, 3000, 1033893291],
         keepAliveIntervalMs: 30000,
